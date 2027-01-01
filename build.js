@@ -1,6 +1,8 @@
 const fs=require('fs');
 const R=f=>fs.readFileSync(f,'utf8'),W=(f,s)=>fs.writeFileSync(f,s),D=n=>JSON.parse(R(`data/${n}.json`));
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+// shows safe web links written in text; everything else stays plain text
+const rich=s=>String(s??'').split(/(<a\s[^<>]*>[^<>]*<\/a>)/).map((p,i)=>{const m=i%2&&p.match(/href="(https?:\/\/[^"]+)"[^>]*>([^<]*)</);return m?`<a href="${e(m[1])}" target="_blank" rel="noopener">${e(m[2])}</a>`:e(p)}).join('');
 const on=a=>(a||[]).filter(x=>x&&x.show!==false);
 const src=p=>e(String(p||'').replace(/^\//,''));
 const page=(f,fn)=>W(f,fn(R(f)));
@@ -11,7 +13,7 @@ const piece=x=>/\.(mp4|webm|mov)$/i.test(x.image)?`<div class="piece"><video src
 page('work.html',s=>swap(s,/(<section><h2>[^<]+<\/h2><div class="gallery">.*?<\/div><\/section>)+/s,secs.map(c=>`<section><h2>${e(c)}</h2><div class="gallery">${work.filter(x=>x.section===c).map(piece).join('')}</div></section>`).join('')));
 // team
 const ini=n=>n.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
-page('team.html',s=>swap(s,/<div class="team">(<article.*?<\/article>)*<\/div>/s,'<div class="team">'+on(D('team').members).map(m=>`<article class="member reveal">${m.photo?`<img class="avatar" src="${src(m.photo)}" alt="${e(m.name)}" style="object-fit:cover">`:`<div class="avatar">${e(ini(m.name||'?'))}</div>`}<h3>${e(m.name)}</h3><b>${e(m.role)}</b><p>${e(m.about)}</p></article>`).join('')+'</div>'));
+page('team.html',s=>swap(s,/<div class="team">(<article.*?<\/article>)*<\/div>/s,'<div class="team">'+on(D('team').members).map(m=>`<article class="member reveal">${m.photo?`<img class="avatar" src="${src(m.photo)}" alt="${e(m.name)}" style="object-fit:cover">`:`<div class="avatar">${e(ini(m.name||'?'))}</div>`}<h3>${e(m.name)}</h3><b>${e(m.role)}</b><p>${rich(m.about)}</p></article>`).join('')+'</div>'));
 // prices
 const G=['Online selling','Business','Booking and property','Organisations','Design','Social media','Video and motion'];
 const items=on(D('prices').items).filter(x=>x.levels&&x.levels.length),N=v=>'₦'+Number(v).toLocaleString('en-NG');
