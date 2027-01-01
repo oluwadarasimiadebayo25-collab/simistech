@@ -1,0 +1,438 @@
+{
+ "items": [
+  {
+   "show": true,
+   "group": "Online selling",
+   "name": "Online store",
+   "line": "Sell your products online, day and night.",
+   "monthly": false,
+   "free_month": true,
+   "plus": true,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 250000,
+     "includes": "Ready-made design, up to 20 products, WhatsApp ordering"
+    },
+    {
+     "label": "Standard",
+     "price": 275000,
+     "includes": "Up to 50 products, cart and online payment"
+    },
+    {
+     "label": "Premium",
+     "price": 300000,
+     "includes": "Up to 100 products, payment and delivery options"
+    },
+    {
+     "label": "Custom",
+     "price": 400000,
+     "includes": "Own design, customer accounts, order tracking"
+    },
+    {
+     "label": "Advanced",
+     "price": 1300000,
+     "includes": "Built around your business: stock control, staff or seller accounts, system links"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Online selling",
+   "name": "Restaurant or catering",
+   "line": "Show your menu and take order requests.",
+   "monthly": false,
+   "free_month": true,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Starting price",
+     "price": 180000,
+     "includes": "Menu, photos, order requests and WhatsApp"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Business",
+   "name": "Landing page",
+   "line": "One page for one product, offer or event.",
+   "monthly": false,
+   "free_month": false,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 60000,
+     "includes": "Essential sections"
+    },
+    {
+     "label": "Standard",
+     "price": 70000,
+     "includes": "More sections"
+    },
+    {
+     "label": "Premium",
+     "price": 80000,
+     "includes": "Full custom page"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Business",
+   "name": "Business website",
+   "line": "For companies, consultants and agencies.",
+   "monthly": false,
+   "free_month": true,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 150000,
+     "includes": "Core pages"
+    },
+    {
+     "label": "Standard",
+     "price": 175000,
+     "includes": "More pages"
+    },
+    {
+     "label": "Premium",
+     "price": 200000,
+     "includes": "Full custom design"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Business",
+   "name": "Portfolio",
+   "line": "For designers, photographers and creators.",
+   "monthly": false,
+   "free_month": true,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Starting price",
+     "price": 80000,
+     "includes": "Your work, your story and a contact form"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Business",
+   "name": "Blog or news",
+   "line": "For writers and media pages.",
+   "monthly": false,
+   "free_month": true,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Starting price",
+     "price": 150000,
+     "includes": "Easy posting, categories and sharing"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Booking and property",
+   "name": "Booking website",
+   "line": "For salons, clinics, coaches and short-lets.",
+   "monthly": false,
+   "free_month": true,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Starting price",
+     "price": 250000,
+     "includes": "Services, available times and booking requests"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Booking and property",
+   "name": "Real estate listings",
+   "line": "For agents and property firms.",
+   "monthly": false,
+   "free_month": true,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Starting price",
+     "price": 300000,
+     "includes": "Listings with photos, details and enquiries"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Organisations",
+   "name": "School website",
+   "line": "Admissions, news and gallery.",
+   "monthly": false,
+   "free_month": true,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Starting price",
+     "price": 500000,
+     "includes": "Admissions information, news and gallery"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Organisations",
+   "name": "Church or NGO",
+   "line": "Events, programmes and donations.",
+   "monthly": false,
+   "free_month": true,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Starting price",
+     "price": 180000,
+     "includes": "Events, programmes and donation details"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Organisations",
+   "name": "School portal or web app",
+   "line": "Results, fees, logins and dashboards.",
+   "monthly": false,
+   "free_month": false,
+   "plus": true,
+   "levels": [
+    {
+     "label": "Starting price",
+     "price": 1300000,
+     "includes": "Scoped and quoted to fit your system"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Design",
+   "name": "Flyer",
+   "line": "One design.",
+   "monthly": false,
+   "free_month": false,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 7000,
+     "includes": "1 revision"
+    },
+    {
+     "label": "Standard",
+     "price": 8500,
+     "includes": "A choice of layout"
+    },
+    {
+     "label": "Premium",
+     "price": 10000,
+     "includes": "2 revisions"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Design",
+   "name": "5 flyers",
+   "line": "A set for your campaign.",
+   "monthly": false,
+   "free_month": false,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 30000,
+     "includes": "1 revision each"
+    },
+    {
+     "label": "Standard",
+     "price": 35000,
+     "includes": "Matching set"
+    },
+    {
+     "label": "Premium",
+     "price": 40000,
+     "includes": "2 revisions each"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Design",
+   "name": "Logo",
+   "line": "Your mark.",
+   "monthly": false,
+   "free_month": false,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 15000,
+     "includes": "1 concept"
+    },
+    {
+     "label": "Standard",
+     "price": 20000,
+     "includes": "1 concept, extra revision"
+    },
+    {
+     "label": "Premium",
+     "price": 25000,
+     "includes": "2 concepts"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Design",
+   "name": "Brand kit",
+   "line": "A consistent look.",
+   "monthly": false,
+   "free_month": false,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 50000,
+     "includes": "Logo and colours"
+    },
+    {
+     "label": "Standard",
+     "price": 65000,
+     "includes": "Adds fonts"
+    },
+    {
+     "label": "Premium",
+     "price": 80000,
+     "includes": "Adds fonts and profile images"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Social media",
+   "name": "Social media, 1 platform",
+   "line": "Monthly management.",
+   "monthly": true,
+   "free_month": false,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 35000,
+     "includes": "8 posts"
+    },
+    {
+     "label": "Standard",
+     "price": 42000,
+     "includes": "10 posts"
+    },
+    {
+     "label": "Premium",
+     "price": 50000,
+     "includes": "12 posts"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Social media",
+   "name": "Social media, 2 platforms",
+   "line": "Monthly management.",
+   "monthly": true,
+   "free_month": false,
+   "plus": false,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 70000,
+     "includes": "8 posts"
+    },
+    {
+     "label": "Standard",
+     "price": 85000,
+     "includes": "10 posts"
+    },
+    {
+     "label": "Premium",
+     "price": 100000,
+     "includes": "12 posts and replies"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Video and motion",
+   "name": "Video editing",
+   "line": "Editing your footage.",
+   "monthly": false,
+   "free_month": false,
+   "plus": true,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 20000,
+     "includes": "Up to 30 seconds: cuts and music"
+    },
+    {
+     "label": "Standard",
+     "price": 35000,
+     "includes": "30 to 60 seconds: captions and transitions"
+    },
+    {
+     "label": "Premium",
+     "price": 60000,
+     "includes": "1 to 3 minutes: captions, colour and sound"
+    },
+    {
+     "label": "Professional",
+     "price": 100000,
+     "includes": "Above 3 minutes or full events"
+    }
+   ]
+  },
+  {
+   "show": true,
+   "group": "Video and motion",
+   "name": "Motion design",
+   "line": "Animated videos with sound.",
+   "monthly": false,
+   "free_month": false,
+   "plus": true,
+   "levels": [
+    {
+     "label": "Basic",
+     "price": 25000,
+     "includes": "5 to 15 seconds"
+    },
+    {
+     "label": "Standard",
+     "price": 45000,
+     "includes": "15 to 30 seconds"
+    },
+    {
+     "label": "Premium",
+     "price": 75000,
+     "includes": "30 to 60 seconds"
+    },
+    {
+     "label": "Professional",
+     "price": 150000,
+     "includes": "1 to 3 minutes"
+    }
+   ]
+  }
+ ]
+}

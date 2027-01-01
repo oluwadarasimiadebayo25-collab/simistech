@@ -1,0 +1,57 @@
+{
+ "items": [
+  {
+   "show": true,
+   "name": "Web design",
+   "about": "A website is where customers check what you offer at any hour. We plan the pages, write clear headings, design the layout and connect your WhatsApp.",
+   "points": [
+    "Online stores",
+    "Business websites",
+    "Landing pages",
+    "Website redesigns"
+   ]
+  },
+  {
+   "show": true,
+   "name": "Social media",
+   "about": "We plan your posts, design them, write captions and help you reply to your community, so your page stays active.",
+   "points": [
+    "Instagram",
+    "TikTok",
+    "Facebook",
+    "WhatsApp"
+   ]
+  },
+  {
+   "show": true,
+   "name": "Graphic design",
+   "about": "From your logo to your next flyer, we keep your colours and fonts consistent so people recognise you.",
+   "points": [
+    "Logos",
+    "Brand identity",
+    "Flyers and banners",
+    "Social media graphics"
+   ]
+  },
+  {
+   "show": true,
+   "name": "Motion design",
+   "about": "Animated adverts and logo intros with sound, led by Rex.",
+   "points": [
+    "Logo intros",
+    "Animated adverts",
+    "Promo videos"
+   ]
+  },
+  {
+   "show": true,
+   "name": "Video editing",
+   "about": "We cut your footage and add captions, music and colour so it is ready to post.",
+   "points": [
+    "Reels and TikToks",
+    "Adverts",
+    "Event videos"
+   ]
+  }
+ ]
+}

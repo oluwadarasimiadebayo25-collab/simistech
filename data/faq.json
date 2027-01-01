@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "show": true,
+   "question": "What do you need from me to start?",
+   "answer": "Your business name, what you sell, your logo if you have one, and any photos of your products or work."
+  },
+  {
+   "show": true,
+   "question": "Can you improve a website I already have?",
+   "answer": "Yes. We redesign existing websites as well as building new ones."
+  },
+  {
+   "show": true,
+   "question": "Can I start small?",
+   "answer": "Yes. You can begin with a single page or a set of flyers and add more later."
+  },
+  {
+   "show": true,
+   "question": "How do we talk during the project?",
+   "answer": "Message us on WhatsApp or send an email, and we will agree the next step with you."
+  }
+ ]
+}

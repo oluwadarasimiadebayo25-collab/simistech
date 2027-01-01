@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "show": true,
+   "section": "Logos",
+   "title": "Damxel Jewelry Enterprises",
+   "image": "img/damxel-logo.jpg"
+  },
+  {
+   "show": true,
+   "section": "Logos",
+   "title": "Thiaa Hair Lab",
+   "image": "img/thiaa-logo.jpg"
+  },
+  {
+   "show": true,
+   "section": "Logos",
+   "title": "T.E.M.A Beauty and Gloss Empire",
+   "image": "img/tema-logo.jpg"
+  },
+  {
+   "show": true,
+   "section": "Logos",
+   "title": "Renys Clothing",
+   "image": "img/renys-logo.jpg"
+  },
+  {
+   "show": true,
+   "section": "Flyers",
+   "title": "Renys Clothing",
+   "image": "img/renys-flyer.jpg"
+  },
+  {
+   "show": true,
+   "section": "Flyers",
+   "title": "Thiaa Hair Lab",
+   "image": "img/thiaa-flyer.jpg"
+  },
+  {
+   "show": true,
+   "section": "Flyers",
+   "title": "Damxel Enterprises",
+   "image": "img/damxel-flyer.jpg"
+  },
+  {
+   "show": true,
+   "section": "Flyers",
+   "title": "T.E.M.A",
+   "image": "img/tema-flyer.jpg"
+  },
+  {
+   "show": true,
+   "section": "Our own campaigns",
+   "title": "Website offer: multi-page sites and online stores",
+   "image": "img/st-offer.jpg"
+  },
+  {
+   "show": true,
+   "section": "Our own campaigns",
+   "title": "For caterers",
+   "image": "img/st-caterers.jpg"
+  },
+  {
+   "show": true,
+   "section": "Our own campaigns",
+   "title": "Follow us on TikTok",
+   "image": "img/st-tiktok.jpg"
+  }
+ ]
+}

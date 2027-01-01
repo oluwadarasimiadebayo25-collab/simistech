@@ -1,0 +1,359 @@
+{
+  "media": {
+    "input": "img",
+    "output": "img"
+  },
+  "content": [
+    {
+      "name": "work",
+      "label": "Work",
+      "type": "file",
+      "path": "data/work.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "items",
+          "label": "Designs and videos",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "show",
+              "label": "Show on site",
+              "type": "boolean",
+              "default": true
+            },
+            {
+              "name": "section",
+              "label": "Section (Logos, Flyers...)",
+              "type": "string"
+            },
+            {
+              "name": "title",
+              "label": "Client name",
+              "type": "string"
+            },
+            {
+              "name": "image",
+              "label": "Picture or video",
+              "type": "file"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "team",
+      "label": "Team",
+      "type": "file",
+      "path": "data/team.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "members",
+          "label": "Members",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "show",
+              "label": "Show on site",
+              "type": "boolean",
+              "default": true
+            },
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "string"
+            },
+            {
+              "name": "role",
+              "label": "Role",
+              "type": "string"
+            },
+            {
+              "name": "about",
+              "label": "About",
+              "type": "text"
+            },
+            {
+              "name": "photo",
+              "label": "Photo",
+              "type": "image"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "prices",
+      "label": "Prices and website types",
+      "type": "file",
+      "path": "data/prices.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "items",
+          "label": "Services",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "show",
+              "label": "Show on site",
+              "type": "boolean",
+              "default": true
+            },
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "string"
+            },
+            {
+              "name": "group",
+              "label": "Tab",
+              "type": "select",
+              "options": {
+                "values": [
+                  "Online selling",
+                  "Business",
+                  "Booking and property",
+                  "Organisations",
+                  "Design",
+                  "Social media",
+                  "Video and motion"
+                ]
+              }
+            },
+            {
+              "name": "line",
+              "label": "Short description",
+              "type": "string"
+            },
+            {
+              "name": "monthly",
+              "label": "Charged monthly",
+              "type": "boolean"
+            },
+            {
+              "name": "free_month",
+              "label": "Comes with free month",
+              "type": "boolean"
+            },
+            {
+              "name": "plus",
+              "label": "Show + on price",
+              "type": "boolean"
+            },
+            {
+              "name": "levels",
+              "label": "Levels",
+              "type": "object",
+              "list": true,
+              "fields": [
+                {
+                  "name": "label",
+                  "label": "Level",
+                  "type": "string"
+                },
+                {
+                  "name": "price",
+                  "label": "Price in naira",
+                  "type": "number"
+                },
+                {
+                  "name": "includes",
+                  "label": "What is included",
+                  "type": "string"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "announcement",
+      "label": "Announcement",
+      "type": "file",
+      "path": "data/announcement.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "show",
+          "label": "Show banner",
+          "type": "boolean"
+        },
+        {
+          "name": "text",
+          "label": "Message",
+          "type": "string"
+        },
+        {
+          "name": "link",
+          "label": "Link",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "reviews",
+      "label": "Client reviews",
+      "type": "file",
+      "path": "data/reviews.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "items",
+          "label": "Reviews",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "show",
+              "label": "Show on site",
+              "type": "boolean",
+              "default": true
+            },
+            {
+              "name": "business",
+              "label": "Business name",
+              "type": "string"
+            },
+            {
+              "name": "comment",
+              "label": "Comment",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "services",
+      "label": "Services",
+      "type": "file",
+      "path": "data/services.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "items",
+          "label": "Services",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "show",
+              "label": "Show on site",
+              "type": "boolean",
+              "default": true
+            },
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "string"
+            },
+            {
+              "name": "about",
+              "label": "Description",
+              "type": "text"
+            },
+            {
+              "name": "points",
+              "label": "Points",
+              "type": "string",
+              "list": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "faq",
+      "label": "Common questions",
+      "type": "file",
+      "path": "data/faq.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "items",
+          "label": "Questions",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "show",
+              "label": "Show on site",
+              "type": "boolean",
+              "default": true
+            },
+            {
+              "name": "question",
+              "label": "Question",
+              "type": "string"
+            },
+            {
+              "name": "answer",
+              "label": "Answer",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "join",
+      "label": "Join us",
+      "type": "file",
+      "path": "data/join.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "open",
+          "label": "Applications open",
+          "type": "boolean"
+        },
+        {
+          "name": "skills",
+          "label": "Skills",
+          "type": "string",
+          "list": true
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "label": "Contacts, home video, visitors",
+      "type": "file",
+      "path": "data/settings.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "phone",
+          "label": "WhatsApp number, starting +234",
+          "type": "string"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "string"
+        },
+        {
+          "name": "tiktok",
+          "label": "TikTok username",
+          "type": "string"
+        },
+        {
+          "name": "home_video",
+          "label": "Home page video",
+          "type": "file"
+        },
+        {
+          "name": "visitor_token",
+          "label": "Cloudflare Web Analytics token",
+          "type": "string"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "members": [
+  {
+   "show": true,
+   "name": "Oluwadarasimi Adebayo Victor",
+   "role": "CEO, Web and Graphic Designer",
+   "about": "Designs the websites, logos and flyers.",
+   "photo": ""
+  },
+  {
+   "show": true,
+   "name": "Oyinkansola Ayomide",
+   "role": "Social Media Manager",
+   "about": "Looks after content and social pages.",
+   "photo": ""
+  },
+  {
+   "show": true,
+   "name": "Abass Jasola",
+   "role": "Senior Developer & Project Manager",
+   "about": "Founder of <a href=\"https://kampuskago.com\" target=\"_blank\" rel=\"noopener\">Kampuskago</a>, a campus app for shopping, deliveries and freelance work, with over 10,000 users. He leads development and keeps each project on track.",
+   "photo": ""
+  },
+  {
+   "show": true,
+   "name": "Oluwatunmise Daniel",
+   "role": "Video Editor",
+   "about": "Edits our videos and short adverts.",
+   "photo": ""
+  },
+  {
+   "show": true,
+   "name": "Rex",
+   "role": "Motion Designer",
+   "about": "Creates the motion graphics, including our showreel.",
+   "photo": ""
+  }
+ ]
+}
