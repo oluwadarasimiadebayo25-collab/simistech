@@ -29,6 +29,12 @@
       "name": "Rex",
       "role": "Motion Designer",
       "about": "Creates the motion graphics, including our showreel."
+    },
+    {
+      "show": true,
+      "name": "Emmanuel Isaiah",
+      "role": "Graphic Designer",
+      "about": "Designs flyers, logos and social media graphics that help brands look clear and stand out."
     }
   ]
 }
